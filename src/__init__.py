@@ -1,0 +1,1 @@
+# Notepad Transcript Automation System
